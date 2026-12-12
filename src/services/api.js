@@ -1,4 +1,6 @@
-const API_BASE_URL = 'https://backend-sece-ecom-vybp.onrender.com'
+const API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL || 'https://backend-sece-ecom-vybp.onrender.com'
+).replace(/\/+$/, '')
 const TOKEN_KEY = 'sece-store-token'
 
 export function getToken() {

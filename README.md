@@ -24,9 +24,11 @@ npm run build
 
 ## Backend connection
 
-The API base URL is configured in `src/services/api.js` and points to:
+The Vite API base URL is configured in `.env`:
 
 `https://backend-sece-ecom-vybp.onrender.com`
+
+To use another backend, change `VITE_API_BASE_URL` in `.env` and restart the Vite dev server. `.env` is ignored by Git; `.env.example` documents the required variable.
 
 The backend requires authentication for catalog reads as well as seller operations. Register as a buyer or seller, then sign in. Registration follows the backend's username and password rules and returns a message, so the app takes new users to the login page rather than treating registration as a login.
 
